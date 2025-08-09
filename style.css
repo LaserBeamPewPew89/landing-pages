@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+
+:root {
+    --dark-background-color: #1F2937;
+    --hero-main-text: #f9faf8;
+    --hero-secondary-text: #E5E7EB;
+    --header-logo-text: #F9FAF8;
+    --button-color: #3882F6;
+    --information-header-text: #1F2937;
+    --quote-section-background-color: #E5E7EB;
+    --quote-text: #1F2937;
+}
+
+/*Site Header*/
+
+header {
+    background-color: var(--dark-background-color);
+    padding: 12px 207px;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+nav a {
+    padding: 0rem 1rem;
+    text-decoration: none;
+    color: var(--hero-secondary-text);
+    font-size: 18px;
+    border-bottom: 2px solid transparent;
+}
+
+nav a:hover {
+    border-bottom: 2px solid black;
+    transition: border-bottom 0.4s ease-in;
+}
+
+.logo {
+    font-size: 24px;
+    color: var(--header-logo-text);
+    font-style: normal;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/*Hero Section*/
+
+.hero {
+    display: flex;
+    flex-direction: row;
+    background-color: var(--dark-background-color);
+    padding: 116px 207px;
+    gap: 60px;
+}
+
+.hero-content p:nth-of-type(1) {
+    font-size: 48px;
+    color: var(--header-logo-text);
+    font-weight: 900;
+}
+
+.hero-content p:nth-of-type(2) {
+    font-size: 18px;
+    color: var(--hero-secondary-text);
+}
+
+.hero-content .sign-up-button{
+    margin-top: 16px;
+    border: none;
+}
+
+.hero.sign-up-button {
+    border: 2px solid;
+}
+
+.hero .image-placeholder {
+    width: 938px;
+    height: 236px;
+}
+
+.image{
+    width: 100%;
+    height: 100%;
+}
+
+/*Features Section*/
+
+.features {
+    padding: 131px 273px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.features-header {
+    color: var(--information-header-text);
+    font-size: 36px;
+    font-weight: 900;
+    margin: 47px;
+}
+
+.flex-containers {
+    display: grid;
+    grid-gap: 47px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-auto-columns: 1fr;
+}
+
+.flex-item>img {
+    border-radius: 15px;
+}
+
+.flex-item>p {
+    text-align: center;
+    color: var(--hero-secondary-text);
+    margin-top: 7px;
+    font-size: 16px;
+}
+
+
+/*Testimonial Section*/
+.testimonial {
+    align-content: center;
+    background-color: var(--quote-section-background-color);
+    height: 430px;
+    padding: 23px 275px;
+}
+
+
+blockquote {
+    font-size: 36px;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--quote-text);
+}
+
+cite {
+    display: flex;
+    justify-self: end;
+    margin-top: 29px;
+    font-weight: bold;
+    color: var(--dark-background-color);
+    font-size: 24px;
+}
+
+/*Footer-CTA Section*/
+
+.footer-cta {
+    padding: 100px 208px;
+}
+
+.sign-up {
+    display: flex;
+    flex-direction: row;
+    background-color: var(--button-color);
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1023px;
+    height: 150px;
+
+}
+
+.sign-up-text {
+    margin: 120px;
+}
+
+.sign-up-text p:nth-of-type(1) {
+    color: var(--header-logo-text);
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.sign-up-text p:nth-of-type(2) {
+    color: var(--hero-secondary-text);
+    font-size: 19px;
+}
+
+.sign-up-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid var(--hero-main-text);
+    background-color: var(--button-color);
+    width: 128px;
+    height: 36px;
+    margin-right: 120px;
+    border-radius: 6px;
+    cursor: pointer;
+    color: var(--hero-main-text);
+    font-weight: bold;
+}
+
+
+.sign-up-button:hover {
+    background-color: var(--header-logo-text);
+    color: var(--button-color)
+}
+
+/*Site Footer Section*/
+
+footer {
+    background-color: var(--dark-background-color);
+    width: 100%;
+    height: 100px;
+    align-content: center;
+}
+
+footer>p {
+    text-align: center;
+    color: var(--quote-section-background-color);
+}
